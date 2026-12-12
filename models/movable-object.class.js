@@ -64,9 +64,6 @@ class MovableObject extends DrawableObject{
     return this.energy == 0;
   }
 
- 
-
-
   playAnimation(images) {
     let interval = this.currentImage % images.length;
     let path = images[interval];
