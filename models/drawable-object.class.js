@@ -19,6 +19,15 @@ class DrawableObject {
     ctx.drawImage(this.img, this.x, this.y, this.width, this.height);
     
   }
+drawFrame(ctx) {//debugger;
+    if (this instanceof Character || this instanceof Chicken) {
+      ctx.beginPath();
+      ctx.lineWidth = "5";
+      ctx.strokeStyle = "blue";
+      ctx.rect( this.x, this.y, this.width, this.height);
+      ctx.stroke();
+    }
+  }
 
 
     /**
