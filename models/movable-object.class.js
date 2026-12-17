@@ -24,16 +24,7 @@ class MovableObject extends DrawableObject{
 
 
 
-  drawFrame(ctx) {//debugger;
-    if (this instanceof Character || this instanceof Chicken) {
-      ctx.beginPath();
-      ctx.lineWidth = "5";
-      ctx.strokeStyle = "blue";
-      ctx.rect( this.x, this.y, this.width, this.height);
-      ctx.stroke();
-    }
-  }
-
+  
   //charectar.isColiding()
   isColliding(mo){
      return this.x + this.width > mo.x &&  // R -> L
@@ -55,8 +46,7 @@ class MovableObject extends DrawableObject{
   isHurt(){
     let timepassed = new Date().getTime() - this.lastHit; // Difference in ms
     timepassed = timepassed / 1000; // difference in sec
-    console.log(timepassed);
-    
+   // console.log(timepassed);
     return timepassed < 1 ;
   }
 
